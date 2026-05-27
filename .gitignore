@@ -1,0 +1,17 @@
+target/
+uploads/
+$env
+
+*.log
+*.local
+
+.idea/
+.vscode/
+.DS_Store
+
+Frontend/node_modules/
+Frontend/dist/
+Frontend/dist-ssr/
+Frontend/vite.config.js.timestamp-*.mjs
+Frontend/preadmin-app/node_modules/
+Frontend/preadmin-app/dist/

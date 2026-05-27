@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: medical-ecommerce-backend
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /actuator/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: medical-ecommerce-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SPRING_PROFILES_ACTIVE
+        value: prod
+      - key: JPA_DDL_AUTO
+        value: update
+      - key: SPRING_DATA_REDIS_URL
+        fromService:
+          type: keyvalue
+          name: medical-ecommerce-cache
+          property: connectionString
+
+  - type: keyvalue
+    name: medical-ecommerce-cache
+    plan: free
+    ipAllowList: []
+    maxmemoryPolicy: allkeys-lru
+
+databases:
+  - name: medical-ecommerce-db
+    plan: free
+    databaseName: medical_ecommerce
+    user: medical_ecommerce_user
