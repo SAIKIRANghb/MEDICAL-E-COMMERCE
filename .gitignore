@@ -4,6 +4,7 @@ $env
 
 *.log
 *.local
+.env
 
 .idea/
 .vscode/
