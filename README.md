@@ -249,6 +249,19 @@ More Render details are in `RENDER_DEPLOYMENT.md`.
 | `REDIS_PORT` | `6379` | Redis port |
 | `KAFKA_BOOTSTRAP_SERVERS` | `localhost:9092` | Kafka bootstrap servers |
 | `VITE_API_BASE_URL` | `/api/v1` | Frontend API root |
+| `APP_CORS_ALLOWED_ORIGINS` | localhost and production Vercel origin | Comma-separated frontend origins allowed by backend CORS |
+
+For the deployed Vercel frontend, set:
+
+```text
+VITE_API_BASE_URL=https://medical-ecommerce-backend.onrender.com/api/v1
+```
+
+For the deployed Render backend, set:
+
+```text
+APP_CORS_ALLOWED_ORIGINS=https://medical-e-commerce-mu.vercel.app
+```
 
 ## Product Categories
 
