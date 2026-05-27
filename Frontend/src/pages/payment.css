@@ -1,0 +1,150 @@
+.payment-page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.payment-header {
+  margin-bottom: 24px;
+}
+
+.payment-header h2 {
+  font-size: 2rem;
+  margin: 0 0 8px;
+}
+
+.payment-panel {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.payment-summary {
+  margin-bottom: 24px;
+}
+
+.payment-address,
+.payment-address-missing {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  display: grid;
+  gap: 5px;
+  margin-top: 14px;
+  padding: 12px;
+}
+
+.payment-address {
+  background: #f8fafc;
+}
+
+.payment-address span,
+.payment-address p,
+.payment-address-missing p {
+  color: #64748b;
+  margin: 0;
+}
+
+.payment-address label {
+  color: #334155;
+  font-weight: 800;
+}
+
+.payment-address select {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  color: #0f172a;
+  font: inherit;
+  padding: 10px 12px;
+  width: 100%;
+}
+
+.payment-address strong,
+.payment-address-missing strong {
+  color: #111827;
+}
+
+.payment-address-missing {
+  background: #fffbeb;
+  border-color: #fde68a;
+}
+
+.payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.payment-methods label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.payment-message {
+  color: #166534;
+  font-weight: 700;
+}
+
+.payment-error {
+  color: #b91c1c;
+  font-weight: 700;
+}
+
+.payment-loading {
+  align-items: center;
+  color: #175cd3;
+  display: flex;
+  font-weight: 800;
+  gap: 8px;
+}
+
+.payment-loader {
+  animation: payment-spin 0.8s linear infinite;
+  border: 3px solid #bfdbfe;
+  border-radius: 50%;
+  border-top-color: #175cd3;
+  height: 16px;
+  width: 16px;
+}
+
+.payment-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.payment-button,
+.payment-secondary {
+  border: none;
+  border-radius: 5px;
+  padding: 12px 22px;
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.payment-button {
+  background: #007bff;
+  color: #fff;
+}
+
+.payment-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.payment-secondary {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+@keyframes payment-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

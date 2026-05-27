@@ -1,0 +1,399 @@
+.medicines-list {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 260px));
+    justify-content: start;
+    padding: 1.25rem 1.5rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.search-summary {
+    padding: 1.5rem 1.5rem 0;
+}
+
+.search-summary h2 {
+    margin-bottom: 0.35rem;
+}
+
+.search-summary p,
+.search-loading {
+    color: #555;
+}
+
+.search-address-row {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 0.9rem;
+}
+
+.search-address-row label {
+    color: #334155;
+    font-weight: 800;
+}
+
+.search-address-row select {
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    color: #0f172a;
+    font: inherit;
+    min-width: min(100%, 320px);
+    padding: 0.65rem 0.75rem;
+}
+
+.search-address-row button {
+    background: #175cd3;
+    border: 0;
+    border-radius: 8px;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 800;
+    padding: 0.65rem 0.9rem;
+}
+
+.search-address-loading {
+    align-items: center;
+    color: #175cd3;
+    display: flex;
+    font-weight: 800;
+    gap: 8px;
+}
+
+.search-loader {
+    animation: search-spin 0.8s linear infinite;
+    border: 3px solid #bfdbfe;
+    border-radius: 50%;
+    border-top-color: #175cd3;
+    height: 16px;
+    width: 16px;
+}
+
+.search-loading {
+    padding: 1.5rem;
+    font-weight: 700;
+}
+
+.medicine-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+    transition: transform 0.2s;
+    padding: 0.85rem;
+    background: #fff;
+    max-width: 260px;
+}
+
+.medicine-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.16);
+}
+
+.medicine-image {
+    max-width: 100%;
+    margin: 0 0 0.75rem;
+}
+
+.medicine-image img {
+    width: 100%;
+    height: 130px;
+    object-fit: contain;
+    border-radius: 6px;
+    background: #f8fafc;
+}
+
+.medicine-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.medicine-name {
+    font-size: 1rem;
+    font-weight: bold;
+    line-height: 1.25;
+    margin: 0;
+}
+
+.medicine-description,
+.medicine-seller,
+.medicine-price {
+    margin: 0;
+}
+
+.medicine-description {
+    color: #475569;
+    display: -webkit-box;
+    font-size: 0.86rem;
+    line-height: 1.35;
+    min-height: 38px;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+.medicine-seller {
+    color: #64748b;
+    font-size: 0.78rem;
+}
+
+.medicine-price {
+    font-size: 1rem;
+    font-weight: bold; /* Highlight price */
+    color: #0f172a;
+}
+
+.medicine-meta {
+    align-items: center;
+    display: flex;
+    gap: 0.5rem;
+    justify-content: space-between;
+}
+
+.status-pill {
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    padding: 4px 8px;
+    white-space: nowrap;
+    background: #e8f5e9;
+    color: #166534;
+}
+
+.search-pagination {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin: 22px 0 34px;
+}
+
+.search-pagination button {
+  background: #175cd3;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 800;
+  padding: 10px 14px;
+}
+
+.search-pagination button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.search-pagination span {
+  color: #344054;
+  font-weight: 800;
+}
+
+.status-out-of-stock {
+    background: #fff3cd;
+    color: #8a5a00;
+}
+
+.status-discontinued {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.medicine-actions {
+    display: grid;
+    gap: 0.45rem;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 0.35rem;
+}
+
+.medicine-actions .review-card-btn {
+    grid-column: 1 / -1;
+}
+
+.buy-btn,
+.cart-btn {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 0.55rem 0.65rem;
+    cursor: pointer;
+    margin-top: 0;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    font-size: 0.86rem;
+    font-weight: bold; /* Emphasize buttons */
+}
+
+.buy-btn:hover,
+.cart-btn:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.buy-btn:disabled,
+.cart-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.62;
+}
+
+.review-modal-backdrop {
+    align-items: center;
+    background: rgba(15, 23, 42, 0.58);
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    left: 0;
+    padding: 1rem;
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: 1000;
+}
+
+.review-modal {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28);
+    max-width: 460px;
+    padding: 1.25rem;
+    width: min(100%, 460px);
+}
+
+.review-modal-header {
+    align-items: flex-start;
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.review-modal-eyebrow {
+    color: #64748b;
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 800;
+    margin-bottom: 0.25rem;
+    text-transform: uppercase;
+}
+
+.review-modal h2 {
+    color: #0f172a;
+    font-size: 1.2rem;
+    line-height: 1.25;
+    margin: 0;
+}
+
+.review-modal-close {
+    align-items: center;
+    background: #f1f5f9;
+    border: 0;
+    border-radius: 50%;
+    color: #334155;
+    cursor: pointer;
+    display: flex;
+    font-size: 1rem;
+    font-weight: 900;
+    height: 32px;
+    justify-content: center;
+    width: 32px;
+}
+
+.review-form {
+    display: grid;
+    gap: 0.55rem;
+}
+
+.review-form label {
+    color: #334155;
+    font-size: 0.86rem;
+    font-weight: 800;
+}
+
+.review-form select,
+.review-form textarea {
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    color: #0f172a;
+    font: inherit;
+    outline: none;
+    padding: 0.7rem 0.75rem;
+    width: 100%;
+}
+
+.review-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.review-form select:focus,
+.review-form textarea:focus {
+    border-color: #175cd3;
+    box-shadow: 0 0 0 3px rgba(23, 92, 211, 0.14);
+}
+
+.review-modal-actions {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: flex-end;
+    margin-top: 1rem;
+}
+
+.review-cancel-btn,
+.review-submit-btn {
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 800;
+    padding: 0.7rem 1rem;
+}
+
+.review-cancel-btn {
+    background: #f1f5f9;
+    color: #334155;
+}
+
+.review-submit-btn {
+    background: #175cd3;
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .medicine-card {
+        flex-direction: column; /* Stack the image and info vertically on small screens */
+        align-items: flex-start; /* Align items to the start */
+    }
+
+    .medicine-image {
+        max-width: 100%; /* Make image take full width */
+        margin-right: 0; /* Remove margin */
+        margin-bottom: 1rem; /* Add space between image and details */
+    }
+
+    .medicine-info {
+        flex-direction: column; /* Stack details vertically */
+        align-items: flex-start; /* Align details to the start */
+    }
+
+    .buy-btn,
+    .cart-btn {
+        width: 100%; /* Make buttons full width on small screens */
+    }
+
+    .review-modal-actions {
+        flex-direction: column-reverse;
+    }
+
+    .review-cancel-btn,
+    .review-submit-btn {
+        width: 100%;
+    }
+}
+
+@keyframes search-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

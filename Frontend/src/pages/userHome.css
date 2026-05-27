@@ -1,0 +1,75 @@
+/* Main home container styling */
+.user-dashboard {
+    display: flex;
+    background-color: #f9f9f9; /* Light background for the home page */
+    min-height: 100vh; /* Ensure the home container takes full viewport height */
+    padding: 20px; /* Add padding for overall spacing */
+}
+
+/* Home container content */
+.user-dashboard .user-dashboard-container {
+    flex: 6;
+    background-color: #ffffff; /* White background for content area */
+    border-radius: 10px; /* Smooth rounded corners */
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+    padding: 20px; /* Padding inside the container */
+    margin: 10px; /* Margin for spacing around the container */
+    transition: box-shadow 0.3s ease, transform 0.3s ease; /* Smooth hover transitions */
+}
+
+/* Widget container */
+.user-dashboard .user-dashboard-widgets {
+    display: flex;
+    flex-wrap: wrap; /* Allow widgets to wrap on smaller screens */
+    padding: 20px;
+    gap: 20px; /* Consistent spacing between widgets */
+}
+
+.dashboard-title {
+    padding: 20px 20px 0;
+}
+
+.dashboard-title h2 {
+    color: #23376e;
+    font-size: 2rem;
+    margin-bottom: 0.35rem;
+}
+
+.dashboard-title p {
+    color: #667085;
+    font-weight: 600;
+}
+
+/* Hover effect for the entire homeContainer */
+.user-dashboard .user-dashboard-container:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15); /* Stronger shadow on hover */
+    transform: translateY(-3px); /* Slight upward movement on hover */
+}
+
+/* Link styling */
+.user-dashboard a {
+    text-decoration: none; /* Remove default underline */
+    color: #333; /* Darker color for better readability */
+    font-weight: 500; /* Medium weight for emphasis */
+    transition: color 0.3s ease; /* Smooth color change on hover */
+}
+
+.user-dashboard a:hover {
+    color: #007bff; /* Light blue color on hover */
+}
+
+/* Responsive design adjustments */
+@media (max-width: 768px) {
+    .user-dashboard {
+        flex-direction: column; /* Stack elements vertically on small screens */
+    }
+
+    .user-dashboard .user-dashboard-container {
+        margin: 0; /* Remove margin on smaller screens for full width */
+        padding: 15px; /* Adjust padding for mobile devices */
+    }
+
+    .user-dashboard .user-dashboard-widgets {
+        flex-direction: column; /* Stack widgets vertically */
+    }
+}

@@ -1,0 +1,83 @@
+.card {
+    width: 300px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .card-image {
+    width: 100%;
+    height: 200px;       /* Adjust the height as needed */
+    object-fit: contain; /* Ensures the image fits inside the container without being cropped */
+  }
+  
+  .card-content {
+    padding: 10px;
+    font-family: Arial, sans-serif;
+  }
+  
+  .card-content h3 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0.5rem 0;
+  }
+  
+  .card-content p {
+    color: #666;
+    font-size: 1rem;
+    margin: 0;
+  }
+
+.product-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.product-card-title {
+  min-height: 44px;
+  line-height: 1.2;
+}
+
+.product-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.product-card-price {
+  color: #0f172a;
+  font-weight: 800;
+}
+
+.status-pill {
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 4px 8px;
+  white-space: nowrap;
+  background: #e8f5e9;
+  color: #166534;
+}
+
+.status-out-of-stock {
+  background: #fff3cd;
+  color: #8a5a00;
+}
+
+.status-discontinued {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.cart-btn:disabled,
+.buy-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.62;
+}
+  
